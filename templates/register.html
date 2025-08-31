@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INSCRIPTION</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      <h2>Inscription</h2>
+      <form method="POST">
+        <div class="input-box">
+          <input type="text" name="nom d'utilisateur" placeholder="Nom d'utilisateur" required>
+          <i class="fa fa-user"></i>
+        </div>
+        <div class="input-box">
+          <input type="email" name="email" placeholder="Email" required>
+          <i class="fa fa-envelope"></i>
+        </div>
+        <div class="input-box">
+          <input type="password" name="Mots de passe" placeholder="Mots de passe" required>
+          <i class="fa fa-lock"></i>
+        </div>
+        <div class="input-box">
+          <input type="password" name="Mots de passe" placeholder="Confirmation mots de passe" required>
+          <i class="fa fa-lock"></i>
+        </div>
+        <button type="submit" class="btn">Inscription</button>
+        <p class="register">Avez vous un compte? <a href="{{ url_for('login') }}">Connexion</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
